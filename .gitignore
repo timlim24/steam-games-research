@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Data: download from Kaggle (see README), too large for GitHub
+dataset/
+
+# Course examples written by other students
+examples/
